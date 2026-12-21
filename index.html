@@ -36,7 +36,8 @@ h1,h2,h3,p,ul,ol{margin:0}ul,ol{list-style:none;padding:0}
 h1,h2,h3,.num,.name,.big,.ship text{font-family:var(--run);font-weight:800;line-height:1;letter-spacing:.03em;text-transform:uppercase}
 .ship .tx{font-family:"Barlow SC",sans-serif;font-weight:700;letter-spacing:0;text-transform:none}
 
-.deck{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;max-width:480px;margin:0 auto;scrollbar-width:none;overscroll-behavior:contain}
+/* fija a la pantalla visible: así crece cuando el navegador esconde su barra de direcciones */
+.deck{position:fixed;inset:0;width:100%;overflow-y:auto;scroll-snap-type:y mandatory;max-width:480px;margin:0 auto;scrollbar-width:none;overscroll-behavior:contain}
 .deck::-webkit-scrollbar{display:none}
 
 /* cada tarjeta es una tabla tallada con una banda de runas alrededor */
